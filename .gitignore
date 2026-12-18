@@ -1,0 +1,12 @@
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.env.save
+.DS_Store
+*.code-workspace
